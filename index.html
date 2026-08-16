@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maejo University สุดเท่ สุดเฟี้ยว</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="brand-logo">Maejo university</div>
+        <nav class="site-navigation">
+            <ul class="nav-list">
+                <li><button class="nav-link active" onclick="switchTab('home-section', this)">หน้าแรก</button></li>
+                <li><button class="nav-link" onclick="switchTab('courses-section', this)">รายวิชาที่เปิดสอน</button></li>
+                <li><button class="nav-link" onclick="switchTab('login-section', this)">เข้าสู่ระบบ</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="page-layout">
+        
+        <main class="main-content">
+            
+            
+            <section id="home-section" class="view-section active">
+                <header class="section-header">
+                    <h2 class="text-highlight">ประกาศ ด่วนที่สุด!!! Haaland มาเยือน</h2>
+                </header>
+                <div class="section-body center-content">
+                    
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZNfhgQ5PBESG3Q4zsuKRlDlEAjEgN1JWdt3IO6EWkKg&s=10" alt="ภาพประกาศ" class="announcement-img">
+                </div>
+                <footer class="section-footer">
+                    <p class="text-highlight">วันที่ 20 มีนาคม พ.ศ.2559</p>
+                </footer>
+            </section>
+
+            
+            <section id="courses-section" class="view-section">
+                <header class="section-header"></header>
+                <div class="section-body align-top">
+                    
+                    <article class="course-search-card">
+                        <div class="form-step">
+                            <div class="step-label">ขั้นที่ 1</div>
+                            <div class="step-content">
+                                <label for="subject-category">หมวดวิชา ..</label>
+                                <select id="subject-category" class="input-control">
+                                    <option>รหัสวิชา ที่ยังใช้อยู่</option>
+                                    <option>ทุกรหัสวิชา</option>
+                                    <option>รหัสวิชา ที่เลิกใช้แล้ว</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-step">
+                            <div class="step-label">ขั้นที่ 2</div>
+                            <div class="step-content">
+                                <label for="faculty">หน่วยงานเจ้าของรายวิชา</label>
+                                <select id="faculty" class="input-control w-large">
+                                    <option>ทั้งหมด</option>
+                                    <option>ผลิตกรรมการเกษตร</option>
+                                    <option>ธุรกิจการเกษตร</option>
+                                    <option>วิศวกรรมและอุตสาหกรรมเกษตร</option>
+                                    <option>วิทยาศาสตร์</option>
+                                    <option>วิทยาลัยบริหารศาสตร์</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-step">
+                            <div class="step-label">ขั้นที่ 3</div>
+                            <div class="step-content">
+                                <label for="limit">จำนวนรายการที่ได้จากการค้นหาไม่เกิน</label>
+                                <select id="limit" class="input-control w-small">
+                                    <option>25</option>
+                                    <option selected>50</option>
+                                    <option>100</option>
+                                    <option>250</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-step">
+                            <div class="step-label">ขั้นที่ 4</div>
+                            <div class="step-content">
+                                <div class="form-row">
+                                    <span class="row-label">ปีการศึกษา</span>
+                                    <div class="input-group">
+                                        <select class="input-control w-small">
+                                            <option>2563</option><option>2564</option><option>2565</option>
+                                        </select>
+                                        <span>-</span>
+                                        <select class="input-control w-small">
+                                            <option>1</option><option>2</option><option>3</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <span class="row-label">วิทยาเขต</span>
+                                    <select class="input-control w-medium">
+                                        <option>ทั้งหมด</option>
+                                        <option>50 : เชียงใหม่</option>
+                                        <option>54 : แพร่</option>
+                                    </select>
+                                </div>
+                                <div class="form-row">
+                                    <span class="row-label">ระดับการศึกษา</span>
+                                    <select class="input-control w-medium">
+                                        <option>ทั้งหมด</option>
+                                        <option>1 : ปริญญาตรี ปกติ</option>
+                                        <option>3 : ปริญญาโท ปกติ</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-step">
+                            <div class="step-label">ขั้นที่ 5</div>
+                            <div class="step-content">
+                                <p class="helper-text">ป้อนข้อความลงในช่องรหัสวิชาและ/หรือชื่อวิชาแล้วกดปุ่ม <strong>ค้นหา</strong> เพื่อเริ่มทำการค้นหาตามเงื่อนไข</p>
+                                <div class="input-group search-action-group">
+                                    <input type="text" class="input-control w-small" placeholder="รหัสวิชา">
+                                    <span class="dash-separator">-</span>
+                                    <input type="text" class="input-control w-medium" placeholder="ชื่อวิชา">
+                                    <button class="btn-search">ค้นหา</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+                <footer class="section-footer"></footer>
+            </section>
+
+            
+            <section id="login-section" class="view-section">
+                <header class="section-header"></header>
+                <div class="section-body center-content">
+                    
+                    <form class="login-form" onsubmit="event.preventDefault();">
+                        <div class="input-group-field">
+                            <span class="field-icon">👤</span>
+                            <input type="text" class="field-input" placeholder="email">
+                            <span class="field-suffix">@mju.ac.th</span>
+                        </div>
+                        <div class="input-group-field">
+                            <span class="field-icon">🔒</span>
+                            <input type="password" class="field-input" placeholder="Password">
+                        </div>
+                        <button type="submit" class="btn-submit">Sign in</button>
+                    </form>
+
+                </div>
+                <footer class="section-footer center-content">
+                    <p class="text-highlight copyright-text">2011 - 2077 © Maejo University</p>
+                </footer>
+            </section>
+        </main>
+
+        <aside id="context-sidebar" class="sidebar">
+            <ul class="sidebar-menu">
+                <li><a href="#">ลืมรหัสกดตรงนี้</a></li>
+                <li><a href="#">ตั้งรหัสใหม่กดตรงนี้</a></li>
+                <li><a href="#">ติดต่อเรา</a></li>
+            </ul>
+        </aside>
+
+    </div>
+
+    <script>
+        function switchTab(sectionId, element) {
+            document.querySelectorAll('.view-section').forEach(el => el.classList.remove('active'));
+            document.querySelectorAll('.nav-link').forEach(el => el.classList.remove('active'));
+            
+            document.getElementById(sectionId).classList.add('active');
+            element.classList.add('active');
+
+            const sidebar = document.getElementById('context-sidebar');
+            if (sectionId === 'login-section') {
+                sidebar.classList.add('active');
+            } else {
+                sidebar.classList.remove('active');
+            }
+        }
+    </script>
+</body>
+</html>
